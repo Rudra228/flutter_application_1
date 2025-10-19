@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949928422501",
+    "project_id": "bestdeeds-13204",
+    "storage_bucket": "bestdeeds-13204.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949928422501:android:71c547a0c0e97d9d97aa8c",
+        "android_client_info": {
+          "package_name": "com.rudra.kconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE5LDG7tJzGHrIelEFD0RSZYwA8rJQajU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
